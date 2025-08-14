@@ -1,0 +1,18 @@
+.header {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  color: rgb(255, 251, 251);
+  font-size: 1qrem;
+  background: linear-gradient(45deg, red, blue);
+}
+
+.header h1 {
+  font-size: 2rem;
+  text-align: center;
+  font-weight: bold;
+}
